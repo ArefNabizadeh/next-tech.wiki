@@ -6,4 +6,4 @@ To clone this wiki
 https://github.com/ArefNabizadeh/next-tech.wiki.git
 ```
 
-[go to home page](https://github.com/ArefNabizadeh/next-tech/wiki/installation)
+[go to Home page](https://github.com/ArefNabizadeh/next-tech/wiki/Home)
